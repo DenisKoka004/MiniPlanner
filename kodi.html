@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Planner</title>
+    <link rel="stylesheet" href="stili.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Mini Planner</h1>
+
+    <nav>
+        <button class="tab active" data-target="detyrat">Detyrat</button>
+        <button class="tab" data-target="blerjet">Blerjet</button>
+        <button class="tab" data-target="shenime">Shënime</button>
+    </nav>
+
+    
+    <section id="detyrat" class="section active">
+        <h2>Detyrat e ditës</h2>
+        <div class="input-box">
+            <input id="detyrInput" type="text" placeholder="Shkruaj detyrën...">
+            <button id="shtoDetyre">Shto</button>
+        </div>
+        <ul id="listaDetyrave"></ul>
+    </section>
+
+    
+    <section id="blerjet" class="section">
+        <h2>Lista e blerjeve</h2>
+        <div class="input-box">
+            <input id="blerjeInput" type="text" placeholder="Shto një artikull...">
+            <button id="shtoBlerje">Shto</button>
+        </div>
+        <ul id="listaBlerjeve"></ul>
+    </section>
+
+    
+    <section id="shenime" class="section">
+        <h2>Shënime</h2>
+        <textarea id="zonaShenimeve" placeholder="Shkruaj diçka që mos ta harrosh..."></textarea>
+        <button id="ruajShenime">Ruaj</button>
+    </section>
+
+</div>
+
+<script src="skripti.js"></script>
+</body>
+</html>
